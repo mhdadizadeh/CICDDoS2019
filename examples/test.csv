@@ -1,0 +1,5 @@
+Flow ID, Source IP, Flow Duration, Total Fwd Packets, Label
+b1,192.0.2.5,9,1,BENIGN
+b2,192.0.2.5,14,2,BENIGN
+b3,192.0.2.6,109,11,ExampleA
+b4,192.0.2.6,129,13,ExampleB
